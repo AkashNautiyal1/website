@@ -45,8 +45,9 @@ to `ShaderGradientCanvas` in the current API. Editor/export-only settings
 (`format`, `frameRate`, `destination`, `embedMode`, and helper visibility) are
 not runtime renderer props; `frameRate={10}` does not cap live rendering.
 
-The background respects reduced-motion preferences, can be paused in the footer,
-and suspends continuous rendering when the hero or browser tab is hidden.
+The background stays fixed behind every section, respects reduced-motion
+preferences, can be paused in the footer, and suspends continuous rendering
+when the browser tab is hidden.
 A CSS gradient remains behind the canvas if WebGL fails, with a footer status
 and a console error. The site uses a single dark theme, with no theme toggle or
 saved theme preference. The third section is a compact company-and-title list.

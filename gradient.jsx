@@ -41,24 +41,20 @@ function Background() {
     const [reducedMotion, setReducedMotion] = useState(() => matchMedia('(prefers-reduced-motion: reduce)').matches);
     const [paused, setPaused] = useState(false);
     const [visible, setVisible] = useState(!document.hidden);
-    const [inView, setInView] = useState(true);
 
     useEffect(() => {
         const media = matchMedia('(prefers-reduced-motion: reduce)');
         const onMotionChange = () => setReducedMotion(media.matches);
         const onVisibilityChange = () => setVisible(!document.hidden);
-        const observer = new IntersectionObserver(([entry]) => setInView(entry.isIntersecting));
-        observer.observe(document.getElementById('about'));
         media.addEventListener('change', onMotionChange);
         document.addEventListener('visibilitychange', onVisibilityChange);
         return () => {
-            observer.disconnect();
             media.removeEventListener('change', onMotionChange);
             document.removeEventListener('visibilitychange', onVisibilityChange);
         };
     }, []);
 
-    const animate = !paused && !reducedMotion && visible && inView;
+    const animate = !paused && !reducedMotion && visible;
 
     return (
         <>
