@@ -4,174 +4,120 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="format-detection" content="telephone=no">
-    <title>Akash Nautiyal | Cybersecurity &amp; SRE Engineer</title>
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    
-    <!-- Performance optimizations -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500&display=swap" rel="stylesheet">
-    
-    <!-- SEO meta tags -->
-    <meta name="description" content="Akash Nautiyal is an SRE and cybersecurity engineer with experience at Microsoft, Qualcomm, Egon Zehnder, and Wipro.">
-    <meta name="keywords" content="Akash Nautiyal, SRE, cybersecurity engineer, Microsoft, Qualcomm, cloud, AI">
+    <title>Akash Nautiyal | Security &amp; Reliability Engineering</title>
+    <meta name="description" content="Akash Nautiyal is a cybersecurity and site reliability engineer focused on secure cloud systems, automation, and practical AI.">
     <meta name="author" content="Akash Nautiyal">
     <link rel="canonical" href="https://akashn.in/">
-    
-    <!-- Open Graph tags for social sharing -->
-    <meta property="og:title" content="Akash Nautiyal | Engineer | Explorer | Thinker">
-    <meta property="og:description" content="Personal website of Akash Nautiyal - Engineer with expertise in security, cloud, and AI">
-    <meta property="og:url" content="https://akashn.in">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta property="og:title" content="Akash Nautiyal | Security &amp; Reliability Engineering">
+    <meta property="og:description" content="Secure systems. Reliable operations. Thoughtful automation.">
+    <meta property="og:url" content="https://akashn.in/">
     <meta property="og:type" content="website">
-    
-    <!-- Twitter Card data -->
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Akash Nautiyal | Engineer | Explorer | Thinker">
-    <meta name="twitter:description" content="Personal website of Akash Nautiyal - Engineer with expertise in security, cloud, and AI">
-
-    <script>
-        try {
-            const savedTheme = localStorage.getItem('theme');
-            const systemTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-            document.documentElement.dataset.theme = savedTheme || systemTheme;
-        } catch (error) {
-            document.documentElement.dataset.theme = 'dark';
-        }
-        document.documentElement.classList.add('hairline-intro');
-        const hairlineFallback = window.setTimeout(() => {
-            document.documentElement.classList.remove('hairline-intro');
-            document.dispatchEvent(new Event('hairline:intro:end'));
-        }, 8000);
-        document.addEventListener('hairline:intro:end', () => {
-            window.clearTimeout(hairlineFallback);
-        }, { once: true });
-    </script>
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-    <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/@lucasmarkes/hairline@0.5.0/+esm" crossorigin>
-    <link rel="stylesheet" href="hairline-loading.css">
-    <link rel="stylesheet" href="minimal.css?v=4">
+    <meta name="twitter:title" content="Akash Nautiyal | Security &amp; Reliability Engineering">
+    <meta name="twitter:description" content="Secure systems. Reliable operations. Thoughtful automation.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/minimal.css">
 </head>
 <body>
-    <div class="hairline-loading-screen" role="status" aria-label="Loading website">
-        <div class="hairline-loading-figure" aria-hidden="true" inert></div>
-    </div>
-    <header class="site-header">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="ambient" aria-hidden="true"><div id="gradient-root"></div></div>
+    <header class="site-header" id="top">
         <a class="wordmark" href="#top" aria-label="Akash Nautiyal, home">AN<span>.</span></a>
         <nav aria-label="Primary navigation">
-            <a href="#top">About</a>
-            <a href="#work">Work</a>
-            <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode">
-                <span class="theme-icon theme-icon-sun" aria-hidden="true">&#9728;</span>
-                <span class="theme-icon theme-icon-moon" aria-hidden="true">&#9790;</span>
-            </button>
+            <a href="#about">About</a>
+            <a href="#work">Experience</a>
+            <a href="#contact">Contact</a>
         </nav>
     </header>
 
-    <main id="top">
-        <section class="hero page" aria-labelledby="hero-title">
+    <main id="main">
+        <section class="hero page" id="about" aria-labelledby="hero-title">
             <div class="hero-copy">
-                <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>Cybersecurity Engineer &amp; SRE</p>
-                <h1 id="hero-title">Akash Nautiyal</h1>
-                <p class="intro">I am cyber security & SRE engineer who build reliable systems and practical security solutions for complex environments, with a focus on cloud, automation, and AI.</p>
+                <p class="eyebrow">Cybersecurity &amp; Site Reliability Engineering</p>
+                <h1 id="hero-title">Akash Nautiyal<span class="heading-dot">.</span></h1>
+                <p class="hero-statement">Secure by design.<br>Reliable by default.</p>
+                <p class="intro">I build secure, resilient cloud systems and use automation to make complex operations simpler.</p>
                 <div class="hero-actions">
-                    <a class="primary-action" href="mailto:akash.nautiyal@outlook.com">Email me</a>
+                    <a class="primary-action" href="mailto:akash.nautiyal@outlook.com">Get in touch <span aria-hidden="true">&#8599;</span></a>
                     <a class="text-action" href="https://github.com/AkashNautiyal1" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">&#8599;</span></a>
                     <a class="text-action" href="https://tinyurl.com/akashnautiyal" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">&#8599;</span></a>
                 </div>
-                <section class="hero-expertise" aria-labelledby="expertise-title">
-                    <h2 id="expertise-title">Expertise</h2>
-                    <div class="expertise-grid">
-                        <article><span>01</span><h3>Security</h3><p>Cybersecurity, application security, threat modeling, cloud security, and DevSecOps.</p></article>
-                        <article><span>02</span><h3>Cloud</h3><p>Azure, Terraform IaC, AWS, APIs, observability, and automation.</p></article>
-                        <article><span>03</span><h3>AI &amp; Tools</h3><p>Copilot Studio, Python, PowerShell, custom AI agents, and Bash.</p></article>
-                    </div>
-                </section>
+            </div>
+            <a class="hero-footnote" href="#expertise"><span>A focused approach to engineering</span><span aria-hidden="true">&#8595;</span></a>
+        </section>
+
+        <section class="page section expertise" id="expertise" aria-labelledby="expertise-title">
+            <div class="section-intro">
+                <p class="eyebrow">01 / Focus</p>
+                <h2 id="expertise-title">Less complexity.<br>More confidence.</h2>
+            </div>
+            <div class="expertise-grid">
+                <article>
+                    <span class="item-number" aria-hidden="true">01</span>
+                    <h3>Security</h3>
+                    <p>Practical protection across applications, infrastructure, and the cloud.</p>
+                    <p class="skill-list">Threat modeling / Cloud security / DevSecOps</p>
+                </article>
+                <article>
+                    <span class="item-number" aria-hidden="true">02</span>
+                    <h3>Reliability</h3>
+                    <p>Resilient infrastructure, clear observability, and repeatable operations.</p>
+                    <p class="skill-list">Azure &amp; AWS / Terraform / Automation</p>
+                </article>
+                <article>
+                    <span class="item-number" aria-hidden="true">03</span>
+                    <h3>Applied AI</h3>
+                    <p>Purpose-built tools that reduce manual work and support better decisions.</p>
+                    <p class="skill-list">Copilot Studio / AI agents / Python &amp; PowerShell</p>
+                </article>
             </div>
         </section>
 
         <section class="work page section" id="work" aria-labelledby="work-title">
-            <div class="work-intro">
-                <p class="eyebrow">Selected journey</p>
-                <h2 id="work-title">Work</h2>
-            </div>
+            <h2 class="eyebrow" id="work-title">02 / Experience</h2>
+            <dl class="experience-list">
+                <div><dt>Microsoft</dt><dd>Site Reliability &amp; Security</dd></div>
+                <div><dt>Qualcomm</dt><dd>Cloud &amp; Security Engineering</dd></div>
+                <div><dt>Egon Zehnder</dt><dd>Infrastructure Engineering</dd></div>
+                <div><dt>Wipro</dt><dd>Technical Consultant</dd></div>
+            </dl>
+        </section>
 
-            <div class="work-content">
-                <section class="experience" aria-labelledby="experience-title">
-                    <div class="section-heading">
-                        <h3 id="experience-title">Experience</h3>
-                    </div>
-                    <div class="experience-list">
-                        <details>
-                            <summary><span class="year">2024 - Now</span><strong>Microsoft</strong><span>Site Reliability &amp; Security</span></summary>
-                            <p>experiences goes here:</p>
-                        </details>
-                        <details>
-                            <summary><span class="year">2022 - 2024</span><strong>Qualcomm</strong><span>Cloud &amp; Security Engineering</span></summary>
-                            <p>experiences goes here:</p>
-                        </details>
-                        <details>
-                            <summary><span class="year">2020 - 2022</span><strong>Egon Zehnder</strong><span>Infrastructure Engineering</span></summary>
-                            <p>experiences goes here:</p>
-                        </details>
-                        <details>
-                            <summary><span class="year">2018 - 2020</span><strong>Wipro</strong><span>Engineering</span></summary>
-                            <p>experiences goes here:</p>
-                        </details>
-                    </div>
-                </section>
-
-                <section class="random" aria-labelledby="random-title">
-                    <div class="section-heading">
-                        <h3 id="random-title">Random</h3>
-                    </div>
-                    <details class="random-details">
-                        <summary>Notes</summary>
-                        <p>content goes here</p>
-                    </details>
-                </section>
-            </div>
+        <section class="contact page section" id="contact" aria-labelledby="contact-title">
+            <p class="eyebrow">03 / Connect</p>
+            <h2 id="contact-title">Good work starts<br>with a conversation.</h2>
+            <a class="contact-link" href="mailto:akash.nautiyal@outlook.com">akash.nautiyal@outlook.com <span aria-hidden="true">&#8599;</span></a>
         </section>
     </main>
 
     <footer>
         <p>&copy; 2026 Akash Nautiyal</p>
-        <p>Engineer. Explorer. Thinker. Doer.</p>
-        <p class="hairline-credit">Illustrations by <a href="https://github.com/lucasmarkes/hairline" target="_blank" rel="noopener noreferrer">Lucas Markes / Hairline</a></p>
+        <div class="footer-tools">
+            <span id="gradient-status" role="status"></span>
+            <span id="motion-control"></span>
+            <a href="#top">Back to top <span aria-hidden="true">&#8593;</span></a>
+        </div>
     </footer>
-    
+
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Akash Nautiyal",
       "url": "https://akashn.in",
-      "jobTitle": "Engineer",
-      "worksFor": {
-        "@type": "Organization",
-        "name": "Microsoft"
-      },
+      "jobTitle": "Cybersecurity and Site Reliability Engineer",
+      "worksFor": { "@type": "Organization", "name": "Microsoft" },
       "alumniOf": [
-        {
-          "@type": "Organization",
-          "name": "Qualcomm"
-        },
-        {
-          "@type": "Organization",
-          "name": "EgonZehnder"
-        },
-        {
-          "@type": "Organization",
-          "name": "Wipro"
-        }
+        { "@type": "Organization", "name": "Qualcomm" },
+        { "@type": "Organization", "name": "Egon Zehnder" },
+        { "@type": "Organization", "name": "Wipro" }
       ],
-      "sameAs": [
-        "https://linkedin.com/in/akashnautiyal",
-        "https://github.com/AkashNautiyal1"
-      ]
+      "sameAs": ["https://linkedin.com/in/akashnautiyal", "https://github.com/AkashNautiyal1"]
     }
     </script>
-    
-    <script src="theme.js"></script>
-    <script type="module" src="hairline-loader.js"></script>
+    <script type="module" src="/gradient.jsx"></script>
 </body>
 </html>
